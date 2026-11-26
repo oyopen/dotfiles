@@ -86,6 +86,10 @@
     recursive = true;
   };
 
+  home.file."Library/Application Support/lazygit/config.yml" = {
+    source = ../../config/lazygit/config.yml;
+  };
+
   home.file.".config/ghostty" = {
     source = ../../config/ghostty;
     recursive = true;
