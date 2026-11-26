@@ -36,6 +36,7 @@
       ghq
       git
       gitui
+      lazygit
       go-task
       herdr.packages.${pkgs.stdenv.hostPlatform.system}.default
       (google-cloud-sdk.withExtraComponents [
