@@ -2,7 +2,7 @@
 alias ll="ls -al"
 alias vi="nvim"
 alias vim="nvim"
-
+alias lg="lazygit"
 # sheldon
 eval "$(sheldon source)"
 
