@@ -31,6 +31,7 @@
       "meetingbar"
       "notion"
       "notion-calendar"
+      "obs"
       "obsidian"
       "pgadmin4"
       "postman"
