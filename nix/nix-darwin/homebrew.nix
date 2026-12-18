@@ -45,6 +45,7 @@
       "spotify"
       "tableplus"
       "typora"
+      "visual-studio-code"
       "zed"
       "1password"
       "1password-cli"
