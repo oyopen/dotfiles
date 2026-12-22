@@ -18,6 +18,8 @@
       upgrade = true;
       cleanup = "uninstall";
     };
+    taps = [ "laishulu/homebrew" ];
+    brews = [ "laishulu/homebrew/macism" ];
     casks = [
       "atok"
       "chatgpt"
