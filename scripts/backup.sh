@@ -5,9 +5,11 @@ BACKUP_DIR="${HOME}/.dotfiles_backup/$(date +%Y%m%d_%H%M%S)"
 
 targets=(
     ~/.config/karabiner
+    ~/.config/kitty/kitty.conf
     ~/.config/mise
     ~/.config/nvim
     ~/.config/sheldon
+    ~/.config/wezterm/wezterm.lua
     ~/.zshrc
     ~/.zprofile
 )
