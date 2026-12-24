@@ -6,6 +6,12 @@ return {
 				backend = "tmux",
 				enabled = true,
 			},
+			tools = {
+				omp = {
+					cmd = { "omp" },
+					is_proc = [[\<omp\>]],
+				},
+			},
 		},
 	},
 	keys = {
