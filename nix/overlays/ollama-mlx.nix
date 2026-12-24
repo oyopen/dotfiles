@@ -4,15 +4,15 @@ let
   mlxSource = final.fetchFromGitHub {
     owner = "ml-explore";
     repo = "mlx";
-    rev = "54a70511f4ea151378d03b657a4fdd823386ea38";
-    hash = "sha256-+2AEtroWcloLa04hbCreMU1R0TtjgqDST1pYDkmKVLw=";
+    rev = "fc344c986c4169d99f76b5d95ae6b4a58a359a63";
+    hash = "sha256-mFvIum3Ik6gMx/1quyfKG7vYDHlckQQ7QJQsMewT9wo=";
   };
 
   mlxCSource = final.fetchFromGitHub {
     owner = "ml-explore";
     repo = "mlx-c";
-    rev = "57731b00e8bed710e0750e7356da9f18f8eb3e20";
-    hash = "sha256-LOtzOtYFeUc1rfE0CyA4oaPnLC0qtZG0AVxhHQFScUA=";
+    rev = "a26f2d584a14ec619ae8db9a09be03becd47598a";
+    hash = "sha256-pgbWKWBY4ii+FPPpj4W79GXQjPT4EMZ8juJdn/Ug+5o=";
   };
 
   xgrammarSource = final.fetchFromGitHub {
@@ -70,7 +70,7 @@ in
 {
   ollama =
     assert final.lib.assertMsg (
-      prev.ollama.version == "0.40.16"
+      prev.ollama.version == "0.40.18"
     ) "ollama-mlx overlay must be updated for Ollama ${prev.ollama.version}";
     prev.ollama.overrideAttrs (oldAttrs: {
       nativeBuildInputs = oldAttrs.nativeBuildInputs ++ [ final.zsh ];
