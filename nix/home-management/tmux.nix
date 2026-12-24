@@ -102,7 +102,7 @@
           set -g @catppuccin_window_flags "icon"
 
           set -g @catppuccin_date_time_text " %m/%d %H:%M"
-          set -g @catppuccin_directory_text " #{pane_current_path}"
+          set -g @catppuccin_directory_text " #{=/15/…:#{b:pane_current_path}}"
 
           # tmux-cpu plugin uses string interpolation on status-right at load time,
           # but catppuccin v2 defers expansion via #{l:...}, so the replacement never happens.
